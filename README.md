@@ -8,11 +8,26 @@ Contact: www.anulum.li | protoscience@anulum.li
 CIRCUIT-MANUFACTURING — repository foundation
 -->
 
+<p align="center">
+  <img src="docs/assets/circuit-manufacturing_header.png" width="1280" alt="Circuit Manufacturing: Versioned routes and recipes, material genealogy, work-order and inspection integration, and controlled supplier handoff">
+</p>
+
 # Circuit Manufacturing
+
+[![Repository correctness](https://github.com/anulum/circuit-manufacturing/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/anulum/circuit-manufacturing/actions/workflows/ci.yml)
+[![Sponsor](https://img.shields.io/badge/Sponsor-GitHub%20Sponsors-ea4aaa?logo=githubsponsors&logoColor=white)](https://github.com/sponsors/anulum)
+[![Buy Me a Coffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-anulum-ffdd00?logo=buymeacoffee&logoColor=black)](https://buymeacoffee.com/anulum)
+[![License: AGPL v3](https://img.shields.io/badge/License-AGPL_v3-blue.svg)](https://www.gnu.org/licenses/agpl-3.0)
+[![REUSE status](https://api.reuse.software/badge/github.com/anulum/circuit-manufacturing)](https://api.reuse.software/info/github.com/anulum/circuit-manufacturing)
+[![OpenSSF Best Practices](https://www.bestpractices.dev/projects/17586/badge)](https://www.bestpractices.dev/projects/17586)
 
 Circuit Manufacturing is being built on the planned manufacturing path to govern foundry and assembly tapeout packages, process routes, qualified recipe releases, moisture-sensitive material states, hazardous-waste compatibility, wafer-sort `STDF v4` / `SEMI E183 RITdb` ingestion with `Cpk` lower-confidence-bound lot gating, per-unit serial genealogy, hardware bill-of-materials anti-counterfeit and cryptographic-provisioning provenance, and closed-loop `8D` corrective-action and `RMA` sibling-lot containment — completely deterministically without requiring AI. This checkout contains repository validation tooling and documentation only. Full foundation qualification is in progress. There is no installed manufacturing-execution package, wafer-sort analyser, genealogy tracker, RMA engine or qualified record schema.
 
-Circuit Manufacturing is part of the **SC Neuromorphic Computing Systems** group (SC-NEUROMORPHIC-COMPUTING-SYSTEMS). The [group and project map](https://github.com/anulum/sc-neurocore/blob/main/docs/ecosystem.md) shows the whole programme and where this repository sits in it.
+Circuit Manufacturing is part of the **SC Neuromorphic Computing Systems** group (SC-NEUROMORPHIC-COMPUTING-SYSTEMS). The [group and project map](docs/ecosystem.md), shared by every repository of the group, shows the whole programme and where this repository sits in it.
+
+<p align="center">
+  <a href="docs/ecosystem.md"><img src="docs/assets/sc_neurocore_group_map.svg" width="960" alt="Group map of the SC Neuromorphic Computing Systems programme: every repository and where it sits"></a>
+</p>
 
 **What does not exist yet:**
 - a manufacturing-execution, `STDF` wafer-sort, genealogy or `8D`/`RMA` engine;
@@ -75,16 +90,36 @@ Read [Architecture](ARCHITECTURE.md), [support](SUPPORT.md), [security reporting
 
 **Not claimed:**
 - a hosted service, released package or DOI;
-- a public CI status;
 - a performed simulation, hardware measurement or sign-off verdict.
 
 ## Licence
 
 Source is licensed under [AGPL-3.0-or-later](LICENSE). A commercial licence is available through the contact in [NOTICE](NOTICE.md).
 
-![ANULUM](docs/assets/anulum_logo_company.jpg)
+<!-- standards:start -->
+<!-- tier0v2:hand-written pending-regeneration -->
+## Standards
 
-![Fortis Studio](docs/assets/fortis_studio_logo.jpg)
+**Implements:** REUSE · SPDX 2.1 · CycloneDX 1.6 · CFF 1.2.0 · OpenSSF Best Practices (passing)
+
+**Practices:** typed (mypy strict) · tested with 100 % statement and branch coverage · CodeQL · Bandit · Gitleaks · dependency-audited · hash-locked dependencies · independently reviewed. Details in [PRACTICES.md](PRACTICES.md); full statement with evidence in [COMPLIANCE.md](COMPLIANCE.md).
+<!-- standards:end -->
+
+<p align="center">
+  <a href="https://www.anulum.li">
+    <img src="docs/assets/protoscience_logo.png" height="44" alt="PROTOSCIENCE">
+  </a>
+  <br><br>
+  <a href="https://www.anulum.li">
+    <img src="docs/assets/brand/anulum_aaa_transparent.png" height="70" alt="ANULUM">
+  </a>
+  &nbsp;&nbsp;&nbsp;&nbsp;
+  <a href="https://www.anulum.li">
+    <img src="docs/assets/fortis_studio_logo.jpg" height="70" alt="Fortis Studio">
+  </a>
+  <br>
+  <em>Developed by <a href="https://www.anulum.li">ANULUM</a> / Fortis Studio under PROTOSCIENCE</em>
+</p>
 
 ## Text and data mining reservation
 The rightsholder, Miroslav Šotek (ANULUM), expressly reserves the use of the
