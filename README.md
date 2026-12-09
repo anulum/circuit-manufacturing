@@ -20,6 +20,7 @@ CIRCUIT-MANUFACTURING — repository foundation
 [![License: AGPL v3](https://img.shields.io/badge/License-AGPL_v3-blue.svg)](https://www.gnu.org/licenses/agpl-3.0)
 [![REUSE status](https://api.reuse.software/badge/github.com/anulum/circuit-manufacturing)](https://api.reuse.software/info/github.com/anulum/circuit-manufacturing)
 [![OpenSSF Best Practices](https://www.bestpractices.dev/projects/17586/badge)](https://www.bestpractices.dev/projects/17586)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24984644.svg)](https://doi.org/10.5281/zenodo.24984644)
 
 Circuit Manufacturing is being built on the planned manufacturing path to govern foundry and assembly tapeout packages, process routes, qualified recipe releases, moisture-sensitive material states, hazardous-waste compatibility, wafer-sort `STDF v4` / `SEMI E183 RITdb` ingestion with `Cpk` lower-confidence-bound lot gating, per-unit serial genealogy, hardware bill-of-materials anti-counterfeit and cryptographic-provisioning provenance, and closed-loop `8D` corrective-action and `RMA` sibling-lot containment — completely deterministically without requiring AI. This checkout contains repository validation tooling and documentation only. Full foundation qualification is in progress. There is no installed manufacturing-execution package, wafer-sort analyser, genealogy tracker, RMA engine or qualified record schema.
 
@@ -89,7 +90,7 @@ Every future domain artefact will carry the platform's common provenance envelop
 Read [Architecture](ARCHITECTURE.md), [support](SUPPORT.md), [security reporting](SECURITY.md) and [citation metadata](CITATION.cff).
 
 **Not claimed:**
-- a hosted service, released package or DOI;
+- a hosted service or released package;
 - a performed simulation, hardware measurement or sign-off verdict.
 
 ## Licence
