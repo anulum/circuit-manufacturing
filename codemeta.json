@@ -1,0 +1,29 @@
+{
+  "@context": "https://doi.org/10.5063/schema/codemeta-2.0",
+  "@type": "SoftwareSourceCode",
+  "name": "Circuit Manufacturing",
+  "description": "Architecture-only repository validation tooling and design for semiconductor tapeout handoff, manufacturing execution and lot traceability: manufacturing packages, process routes, recipe releases, material and moisture tracking, wafer-sort capability lower-confidence gating, unit serial genealogy, hardware bill-of-materials provenance and corrective-action containment. No manufacturing-execution package, wafer-sort analyser, genealogy tracker, RMA engine or qualified record schema is released.",
+  "version": "0.1.0",
+  "datePublished": "2026-12-08",
+  "identifier": "https://doi.org/10.5281/zenodo.24984644",
+  "license": "https://spdx.org/licenses/AGPL-3.0-or-later",
+  "codeRepository": "https://github.com/anulum/circuit-manufacturing",
+  "issueTracker": "https://github.com/anulum/circuit-manufacturing/issues",
+  "readme": "https://github.com/anulum/circuit-manufacturing/blob/main/README.md",
+  "url": "https://anulum.li/",
+  "author": [
+    {
+      "@type": "Person",
+      "@id": "https://orcid.org/0009-0009-3560-0851",
+      "givenName": "Miroslav",
+      "familyName": "Šotek"
+    }
+  ],
+  "keywords": [
+    "semiconductor manufacturing",
+    "wafer-sort capability",
+    "unit serial genealogy",
+    "evidence provenance"
+  ],
+  "programmingLanguage": "Python"
+}
