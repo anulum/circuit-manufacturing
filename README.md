@@ -31,6 +31,7 @@ Circuit Manufacturing is part of the **SC Neuromorphic Computing Systems** group
 </p>
 
 **What does not exist yet:**
+
 - a manufacturing-execution, `STDF` wafer-sort, genealogy or `8D`/`RMA` engine;
 - a registered runtime record schema;
 - an active foundry tapeout, OSAT line or factory integration.
@@ -62,6 +63,7 @@ Circuit Manufacturing is part of the **SC Neuromorphic Computing Systems** group
 **Capability registration and handoffs:** Registers the manufacturing-execution manifest with Circuit Core and exports provenance, genealogy and RMA records to Deploy Pack, Field Ops Witness, Flight Recorder, Neuro Safety Case, Evidence Manifest Toolkit and Experiment Ledger.
 
 **Explicit non-claims and operating boundaries:**
+
 - It belongs to the planned manufacturing path: no factory, foundry run or assembly line is claimed to exist today.
 - Every manufacturing route, lot gate, genealogy trace and corrective-action check works deterministically without machine learning.
 - Point-estimate `Cpk` alone never clears parametric wafer-sort acceptance: lot gating requires a one-sided lower confidence bound naming sample size `n`, confidence level and estimator.
@@ -70,6 +72,7 @@ Circuit Manufacturing is part of the **SC Neuromorphic Computing Systems** group
 ## Current tooling
 
 Repository controls inspect:
+
 - metadata and source attribution;
 - workflows and dependency alignment;
 - native documentation and repository inventory;
@@ -90,6 +93,7 @@ Every future domain artefact will carry the platform's common provenance envelop
 Read [Architecture](ARCHITECTURE.md), [support](SUPPORT.md), [security reporting](SECURITY.md) and [citation metadata](CITATION.cff).
 
 **Not claimed:**
+
 - a hosted service or released package;
 - a performed simulation, hardware measurement or sign-off verdict.
 
@@ -123,6 +127,7 @@ Source is licensed under [AGPL-3.0-or-later](LICENSE). A commercial licence is a
 </p>
 
 ## Text and data mining reservation
+
 The rightsholder, Miroslav Šotek (ANULUM), expressly reserves the use of the
 works in this repository for text and data mining, including the collection of
 this content for, and its use in, training, fine-tuning or evaluating machine

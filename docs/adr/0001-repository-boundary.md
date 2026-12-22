@@ -17,6 +17,7 @@ Lot genealogy, `STDF` wafer-sort statistics, OSAT key-provisioning security, moi
 ## Decision
 
 **What Circuit Manufacturing owns:**
+
 - manufacturing package, process route and recipe release;
 - material state, genealogy event, work order and material disposition;
 - change proposal and supplier handoff;
@@ -42,5 +43,6 @@ Lot genealogy, `STDF` wafer-sort statistics, OSAT key-provisioning security, moi
 **What it cannot qualify:** unimplemented schemas, solvers, hardware or sign-off verdicts.
 
 **Architectural consequences:**
+
 - Circuit Manufacturing owns the thirteen manufacturing, provenance, wafer-sort and RMA contracts on the planned manufacturing path;
 - real-time equipment protocols, safety interlocks and input-surface clamps live separately in Circuit Automation, avoiding any cyclic dependency.

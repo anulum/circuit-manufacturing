@@ -23,11 +23,13 @@ Foundation qualification is in progress.
 ## Future domain inputs
 
 **Supplied data, with no authority.** The following inputs are treated strictly as supplied data:
+
 - tapeout archives, BOM tables and supplier certificates;
 - `STDF v4` / `SEMI E183 RITdb` wafer-sort logs and serial scans;
 - field return reports and change proposals.
 
 They grant no authority to:
+
 - release a foundry mask set, work order, disposition or supplier handoff without person-in-role approval;
 - export plaintext cryptographic provisioning keys to an OSAT;
 - skip safety-critical or contracted test bins via adaptive test ordering;

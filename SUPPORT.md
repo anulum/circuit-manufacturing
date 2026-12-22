@@ -10,7 +10,7 @@ CIRCUIT-MANUFACTURING — repository foundation
 
 # Support
 
-For questions about project scope, licensing or contributions, contact Miroslav Šotek, ANULUM, at protoscience@anulum.li.
+For questions about project scope, licensing or contributions, contact Miroslav Šotek, ANULUM, at <protoscience@anulum.li>.
 
 The repository foundation is under construction. There is no released package, manufacturing-execution service, installation support commitment or qualified tapeout or lot-gating flow. Do not rely on planned records for a mask-release, wafer-disposition, chemical-compatibility, anti-counterfeit or field-containment decision.
 

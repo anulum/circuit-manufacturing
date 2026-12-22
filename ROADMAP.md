@@ -13,6 +13,7 @@ CIRCUIT-MANUFACTURING — repository foundation
 ## Current foundation
 
 **Being qualified:**
+
 - repository identity and legal texts;
 - architecture and governance;
 - native documentation;
@@ -27,12 +28,14 @@ CIRCUIT-MANUFACTURING — repository foundation
 3. **Moisture floor-life, `GHS` waste-compatibility, anti-counterfeit BOM and sibling-lot `RMA` hold validators.**
 
 **Enrolled with every implementation change:**
+
 - strict native typing and linting;
 - native documentation;
 - meaningful statement and branch coverage;
 - affected boundary tests and benchmarks.
 
 **Requires its own evidence and explicit approval:**
+
 - every supplier handoff, recipe release, work order and material disposition;
 - adaptive test bin changes;
 - public activation and release.
